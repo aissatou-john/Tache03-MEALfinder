@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>Planificateur</title>
+</head>
+<body>
+  
+    <nav class="  px-6 py-4 flex justify-between bg-amber-200 shadow-md">
+           <div class="bg-">
+               <a
+                   href="/index.html"
+                   class="text-3xl font-bold text-orange-500 " >
+                   MEALfinder
+               </a>
+
+           </div>
+           <div>
+
+               <ul class="flex items-center gap-8 font-medium ">
+       
+                   <li>
+                    <i class="fa-solid fa-house-user "></i>
+                       <a
+                           href="/index.html"
+                           class="hover:text-orange-500 transition">
+                           Accueil
+                       </a>
+                   </li>
+       
+                   <li>
+                    <i class="fa-solid fa-utensils"></i>
+
+                       <a
+                           href="./recettes.html"
+                           class="hover:text-orange-500 transition">
+                           Recettes
+                       </a>
+                   </li>
+       
+                   <li>
+                    <i class="fa-solid fa-heart"></i>
+                       <a
+                           href="./favorites.html"
+                           class="hover:text-orange-500 transition">
+                            Favoris
+                       </a>
+                   </li>
+       
+                   <li>
+                    <i class="fa-solid fa-calendar"></i>
+                       <a
+                           href="./planneur.html"
+                           class="hover:text-orange-500 transition">
+                            Plannificateur
+                       </a>
+                   </li>
+       
+               </ul>
+           </div>
+
+    </nav>
+  
+  <main>
+    <section class="bg-orange-500 text-white py-12">
+        <div class="max-w-7xl mx-auto text-center">
+
+            <h1 class="text-5xl font-bold mb-4">
+                 Mon planificateur de repas
+            </h1>
+
+            <p class="text-lg">
+                Organisez vos recettes pour toute la semaine.
+            </p>
+            </div>
+        </section>
+
+        <section class="bg-amber-50 py-16">
+
+    <h2>
+        Planning de la semaine
+    </h2>
+
+    <div id="plannerContainer"  class="max-w-7xl mx-auto grid md:grid-cols-3 gap-6">
+
+    </div>
+
+</section>
+
+        <section class="max-w-7xl mx-auto py-12">
+
+            <h2 class="text-4xl font-bold mb-6">
+                 Liste de courses
+            </h2>
+
+            <p>
+                Ingrédients calculés à partir de votre planification.
+            </p>
+
+            <ul id="shoppingList" class="bg-white rounded-2xl shadow-lg p-8 space-y-2">
+
+               
+
+            </ul>
+
+        </section>
+
+
+        <section class="flex justify-center gap-6 pb-16">
+
+            <button id="generateShoppingList" class="bg-orange-500 text-white px-8 py-3 rounded-xl shadow-lg">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Générer la liste de courses
+            </button>
+
+            <button id="viderPlanner" class="bg-red-500 text-white px-8 py-3 rounded-xl shadow-lg">
+                <i class="fa-solid fa-trash-can"></i>
+                Vider le planificateur
+            </button>
+
+        </section>
+  </main>
+
+  <footer class="bg-slate-900 text-white py-10">
+
+    <div class="max-w-7xl mx-auto">
+
+        <h3>
+            MEALfinder
+        </h3>
+
+        <p>
+            Découvrez des milliers de recettes
+            grâce à  MEALfinder .
+        </p>
+        <p class="mt-8 ml-120">
+            © 2026 Tous droits réservés.
+        </p>
+    </div>
+
+</footer>
+  <script src="../js/config.js"></script>
+<script src="../js/api.js"></script>
+  <script src="../js/planneur.js"></script>
+</body>
+</html>

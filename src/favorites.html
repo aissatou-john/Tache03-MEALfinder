@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>Favoris</title>
+</head>
+<body>
+    <nav class="  px-6 py-4 flex justify-between bg-amber-200 shadow-md">
+           <div class="bg-">
+               <a
+                   href="/index.html"
+                   class="text-3xl font-bold text-orange-500 " >
+                   MEALfinder
+               </a>
+
+           </div>
+           <div>
+
+               <ul class="flex items-center gap-8 font-medium ">
+       
+                   <li>
+                    <i class="fa-solid fa-house-user "></i>
+                       <a
+                           href="/index.html"
+                           class="hover:text-orange-500 transition">
+                           Accueil
+                       </a>
+                   </li>
+       
+                   <li>
+                    <i class="fa-solid fa-utensils"></i>
+
+                       <a
+                           href="./recettes.html"
+                           class="hover:text-orange-500 transition">
+                           Recettes
+                       </a>
+                   </li>
+       
+                   <li>
+                    <i class="fa-solid fa-heart"></i>
+                       <a
+                           href="./favorites.html"
+                           class="hover:text-orange-500 transition">
+                            Favoris
+                       </a>
+                   </li>
+       
+                   <li>
+                    <i class="fa-solid fa-calendar"></i>
+                       <a
+                           href="./planneur.html"
+                           class="hover:text-orange-500 transition">
+                            Plannificateur
+                       </a>
+                   </li>
+       
+               </ul>
+           </div>
+
+    </nav>
+    <main>
+        <section class="bg-orange-500 text-white py-12">
+            <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-5xl font-bold mb-4">
+                Mes recettes favorites
+            </h2>
+            <p class="text-lg">
+                Retrouvez rapidement toutes les recettes que vous avez enregistrées.
+            </p>
+
+            <p class="mt-4 text-xl">
+                Nombre de recettes favorites :
+            </p>
+
+            <span id="favoritesCount">
+                
+            </span>
+            </div>
+
+            </section>
+
+            <section  class="bg-amber-50 py-16">
+                <div id="favorisconteneur" class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+                    
+                </div>
+            </section>
+
+            <section id="emptyfavoris">
+
+                <p>
+                    Ajoutez vos recettes préférées pour les retrouver ici.
+                </p>
+
+
+            </section>
+
+            <section class="py-10 flex justify-center">
+
+            <button id="removeAllFavorites"  class="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-xl shadow-lg">
+                 Supprimer tous les favoris
+                 <i class="fa-solid fa-trash-can"></i>
+            </button>
+
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-white py-10">
+
+    <div class="max-w-7xl mx-auto">
+
+        <h3>
+            MEALfinder
+        </h3>
+
+        <p>
+            Découvrez des milliers de recettes
+            grâce à  MEALfinder .
+        </p>
+        <p class="mt-8 ml-120">
+            © 2026 Tous droits réservés.
+        </p>
+
+    </div>
+
+</footer>
+    <script src="../js/config.js"></script>
+<script src="../js/api.js"></script>
+    <script src="../js/favorites.js"></script>
+</body>
+</html>
